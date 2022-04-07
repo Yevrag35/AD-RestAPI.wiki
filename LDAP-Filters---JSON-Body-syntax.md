@@ -11,7 +11,27 @@ The [keywords](https://github.com/Yevrag35/AD-RestAPI/blob/master/AD.Api.Ldap/Fi
 | __Band__ | Object | 1x - Name/Value Pair
 | __Bor__ | Object | 1x - Name/Value Pair
 
-Here are some examples of each:
+# Name/Value Pairs
+
+These are the typical \<LDAP Property\> = \<Value\> entries that you expect in a query.  In the JSON body of a request, they would be normal property/value pairs in a JSON object.  Wildcards are accepted on the same properties that accept them in LDAP.
+
+```json
+{
+  "name": "John Doe"
+}
+```
+and its LDAP equivalent: <code>(name=John Doe)</code>
+
+## Null values
+
+When you want to query for property with a <code>null</code> value, the JSON body should include that property with a null value as well.  The API will serialize this:
+
+```json
+{ "mail": null }
+```
+into -> <code>(!(mail=*))</code>
+
+---
 
 # AND
 
@@ -25,6 +45,7 @@ Statements under must be ALL true.
   }
 }
 ```
+Serialized: <code>(&(name=John Do*)(mail=*@contoso.com))</code>
 
 # OR
 
@@ -43,7 +64,7 @@ An array of statements under where ANY are true.
   ]
 }
 ```
-
+Serialized: <code>(|(name=\*Doe)(&(mail=john@\*)(physicalDeliveryOfficeName=The Burbs)))</code>
 # NOT
 
 An object which wraps a statement that must be NOT true.
@@ -56,6 +77,7 @@ An object which wraps a statement that must be NOT true.
   }
 }
 ```
+Serialized: <code>(&(co=US)(!(name=That guy)))</code>
 
 # NOR
 
@@ -76,6 +98,7 @@ An object which wraps a statement that must be NOT true.
   ]
 }
 ```
+Serialized: <code>(&(!(proxyAddresses=\*contoso.com))(!(proxyAddresses=\*doeindust*.com))(!(!(proxyAddresses=\*))))</code>
 
 # BAND
 
@@ -88,6 +111,7 @@ Bitwise AND Operator - Each bit (flag) specified of the property must be present
   }
 }
 ```
+Serialized: <code>(userAccountControl:1.2.840.113556.1.4.803:=514)</code>
 
 # BOR
 
@@ -100,3 +124,4 @@ Bitwise OR operator - Any bit (flag) specified of the property must be present.
   }
 }
 ```
+Serialized: <code>(userAccountControl:1.2.840.113556.1.4.804:=65538)</code>
