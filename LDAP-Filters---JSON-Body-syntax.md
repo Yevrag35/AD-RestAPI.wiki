@@ -4,12 +4,13 @@ The [keywords](https://github.com/Yevrag35/AD-RestAPI/blob/master/AD.Api.Ldap/Fi
 
 | Keyword       | JSON Type     | Expected Values |
 | ------------- |:-------------:| ------------ |
-| __And__ | Object | Any (but no duplicate keys)
-| __Or__ | Array | Any
-| __Not__ | Object | 1x - Name/Value Pair
-| __Nor__ | Array | Any
-| __Band__ | Object | 1x - Name/Value Pair
-| __Bor__ | Object | 1x - Name/Value Pair
+| [__And__](#And) | Object | Any (but no duplicate keys)
+| [__Or__](#Or) | Array | Any
+| [__Not__](#Not) | Object | 1x - Name/Value Pair
+| [__Nor__](#Nor) | Array | Any
+| [__Band__](#Band) | Object | 1x - Name/Value Pair
+| [__Bor__](#Bor) | Object | 1x - Name/Value Pair
+| [__Recurse__](#Recurse) | Object | 1x - Name/Value Pair; __*Value must be distinguishedName*__
 
 # Name/Value Pairs
 
@@ -125,3 +126,19 @@ Bitwise OR operator - Any bit (flag) specified of the property must be present.
 }
 ```
 Serialized: <code>(userAccountControl:1.2.840.113556.1.4.804:=65538)</code>
+
+# RECURSE
+
+A unique Extensible Match that looks up the ancestry of an object.  It is limited to filters that apply to a DistinguishedName (DN).  The example below shows a recursive group membership check.
+
+```json
+{
+  "and": {
+    "name": "John Doe",
+    "recurse": {
+      "memberOf": "CN=Some Group,OU=Security,DC=contoso,DC=com"
+    }
+  }
+}
+```
+Serialized: <code>(&(name=John Doe)(memberOf:1.2.840.113556.1.4.1941:=CN=Some Group,OU=Security,DC=contoso,DC=com))
