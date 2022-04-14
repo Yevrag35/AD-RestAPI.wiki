@@ -1,0 +1,3 @@
+I hope to be able to give everyone some options on how end-users will be able to authenticate to use the API.
+
+If you clone this Repo, you'll find that by default it's set to use Windows Authentication in IIS.  This is fine for most situations, but it's __HIGHLY__ recommended you read the [Walkthrough on Negotiate/NTLM/Kerberos](https://github.com/Yevrag35/AD-RestAPI/tree/master/Walkthroughs/Authentication/Negotiate-NTLM-Kerberos).
