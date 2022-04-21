@@ -131,3 +131,36 @@ EXAMPLE
 ---
 
 # Set
+
+Indicates to replace ALL values of the designated properties with a replacement set.
+
+Set accepts an JSON object of additional JSON objects whose key is the LDAP attribute name.  The values for each object can be either a single int or  string value or an array of values.
+
+EXAMPLE 1
+
+```json
+{
+  "dn": "CN=John Doe,DC=contoso,DC=com",
+  "edits": {
+    "set": {
+      "proxyAddresses": "smtp:badaddress@smtp.com"
+    }
+  }
+}
+```
+
+EXAMPLE 2
+
+```json
+{
+  "dn": "CN=John Doe,DC=contoso,DC=com",
+  "edits": {
+    "set": {
+      "proxyAddresses": [
+        "smtp:badaddress@smtp.com",
+        "smtp:anotherbadaddress@smtp.com"
+      ]
+    }
+  }
+}
+```
