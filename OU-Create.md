@@ -48,6 +48,8 @@ EXAMPLE
 
 The provided query parameters or request body is malformed or invalid.
 
+* \*NOTE\* - Depending on where it fails in the process, the OU may have been created.
+
 ```json
 {
   "success": false,
