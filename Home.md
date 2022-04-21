@@ -15,13 +15,13 @@ View pages about each of the different endpoints and requests.
 
 | Endpoint       | Rest Method(s)   | For AD ObjectClass
 | ---------------- | ---------------- | ----------------- |
-| /create/group    | POST             | group
-| /create/ou       | POST             | organizationalUnit
-| /create/user     | POST             | user
-| /delete          | DELETE           | \*ANY\*
-| /edit            | PUT              | \*ANY\*
-| /move            | PUT              | \*ANY\*
-| /rename          | PUT              | \*ANY\*
+| [/create/group](https://github.com/Yevrag35/AD-RestAPI/wiki/Group-Create)    | POST             | group
+| [/create/ou](https://github.com/Yevrag35/AD-RestAPI/wiki/OU-Create)       | POST             | organizationalUnit
+| [/create/user](https://github.com/Yevrag35/AD-RestAPI/wiki/User-Create)     | POST             | user
+| [/delete](https://github.com/Yevrag35/AD-RestAPI/wiki/Endpoints#delete)          | DELETE           | \*ANY\*
+| [/edit](https://github.com/Yevrag35/AD-RestAPI/wiki/Endpoints#edit)            | PUT              | \*ANY\*
+| [/move](https://github.com/Yevrag35/AD-RestAPI/wiki/Endpoints#move)            | PUT              | \*ANY\*
+| [/rename](https://github.com/Yevrag35/AD-RestAPI/wiki/Endpoints#rename)          | PUT              | \*ANY\*
 | [/search](https://github.com/Yevrag35/AD-RestAPI/wiki/Generic-Search)          | GET, POST        | \*ANY\*
 | [/search/computer](https://github.com/Yevrag35/AD-RestAPI/wiki/Computer-Query) | GET, POST        | computer
 | [/search/group](https://github.com/Yevrag35/AD-RestAPI/wiki/Group-Query)    | GET, POST        | group
