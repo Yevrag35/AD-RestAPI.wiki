@@ -2,7 +2,7 @@
 
 Creates a new Active Directory group with the specified attributes from the request body.
 
-## Parameters
+## Query Parameters
 
 See [create query parameters](https://github.com/Yevrag35/AD-RestAPI/wiki/Endpoints#create-query-parameters)
 
