@@ -4,3 +4,18 @@ The search endpoint is broken into 4 distinct controllers:
 1. [Generic](https://github.com/Yevrag35/AD-RestAPI/wiki/Generic-Search)
 1. Group
 1. User
+
+## Global Query Parameters
+
+All of the search endpoints allow for these query parameters in the request:
+
+| Name              | Type      | Enum Values             | Default Value  | Description
+| ----------------- | --------- | ----------------------- | -------------- | ----------   |
+| domain            | string    |                         | _null_         | The domain the server should search in.
+| includeDetails    | boolean   |                         | false          | Indicates the response should details about the LDAP query that was made.
+| limit             | integer   |                         | 0              | Set the limit size of the query; 0 indicates 'no limit'.
+| properties        | string[]  |                         | _null_         | A space (or '+') delimited list of additional properties that each found result should return with.
+| scope             | string    | base, oneLevel, subtree | subtree        | The search scope the query is performed with.
+| searchBase        | string    |                         | _null_         | The distinguishedName of the SearchBase the query should start at.
+| sortBy            | string    |                         | name           | The property the results will sorted by.
+| sortDir           | string    | asc, desc               | asc            | The sort direction.
