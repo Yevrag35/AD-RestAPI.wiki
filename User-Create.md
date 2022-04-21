@@ -1,4 +1,4 @@
-# POST /create/group
+# POST /create/user
 
 Creates a new Active Directory user account with the specified attributes from the request body.
 
@@ -27,7 +27,20 @@ See [create query parameters](https://github.com/Yevrag35/AD-RestAPI/wiki/Endpoi
 EXAMPLE
 
 ```json
-
+{
+    "displayName": "whatev",
+    "cn": "asdfasdf",
+    "path": "OU=Real Users,DC=contoso,DC=com",
+    "mail": "whatev@noone.com",
+    "mailNickname": "asdfasdf2",
+    "manager": "CN=Everyone,OU=Real Users,DC=contoso,DC=com",
+    "proxyAddresses": [
+        "SMTP:whatev@noone.com",
+        "smtp:asdfasdf@gogogogo.net"
+    ],
+    "userAccountControl": "NormalUser, Disabled, PasswordNeverExpires",
+    "userPrincipalName": "whatev@noone.com"
+}
 ```
 
 # Returns
