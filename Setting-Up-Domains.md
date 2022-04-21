@@ -21,3 +21,5 @@ An example of a domain entry in the appsettings.json file looks like:
 ```
 
 The key name is the FQDN of the domain that can be contacted.  As long as the '$schema' entry of the appsettings.json file is set to 'https://raw.githubusercontent.com/Yevrag35/AD-RestAPI/master/AD.Api-NET6/Schemas/AD.Api-appsettings_schema.json', you can open the json file in VSCode or Visual Studio to verify the schema.
+
+\*NOTE\* - In the Beta builds here, only Forest root domains are supported (because of the Schema querying and attribute validation).
