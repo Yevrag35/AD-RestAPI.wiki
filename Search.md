@@ -11,7 +11,7 @@ All of the search endpoints allow for these query parameters in the request:
 
 | Name              | Type      | Enum Values             | Default Value  | Description
 | ----------------- | --------- | ----------------------- | -------------- | ----------   |
-| domain            | string    |                         | _null_         | The domain the server should search in.
+| domain            | string    |                         | _null_         | The domain or domain controller the server should use in the search.
 | includeDetails    | boolean   |                         | false          | Indicates the response should details about the LDAP query that was made.
 | limit             | integer   |                         | 0              | Set the limit size of the query; 0 indicates 'no limit'.
 | properties        | string[]  |                         | _null_         | A space (or '+') delimited list of additional properties that each found result should return with.
