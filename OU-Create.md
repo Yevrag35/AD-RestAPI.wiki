@@ -35,7 +35,7 @@ EXAMPLE
 
 # Returns
 
-## 200 OK
+## 201 Created
 ```json
 {
   "dn": "<DN of the newly created OU>",
