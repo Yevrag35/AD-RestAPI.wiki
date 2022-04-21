@@ -12,7 +12,7 @@ All of the create endpoints allow for these query parameters in the request:
 
 | Name              | Type      | Enum Values             | Default Value  | Description
 | ----------------- | --------- | ----------------------- | -------------- | ----------   |
-| domain            | string    |                         | _null_         | The domain or domain controller the server should use in the search.
+| domain            | string    |                         | _null_         | The domain or domain controller the server should use..
 
 ---
 
@@ -27,7 +27,7 @@ Deletes an object from Active Directory.
 | Name              | Type      | Enum Values             | Default Value  | Description
 | ----------------- | --------- | ----------------------- | -------------- | ----------   |
 | dn[*](https://github.com/Yevrag35/AD-RestAPI/wiki/Endpoints#asterisk)                | string    |                         | N/A         | The distinguishedName of the object to delete.
-| domain            | string    |                         | _null_         | The domain or domain controller the server should use in the search.
+| domain            | string    |                         | _null_         | The domain or domain controller the server should use.
 
 ---
 
@@ -45,15 +45,53 @@ See [Edit Operation - JSON Body Syntax](https://github.com/Yevrag35/AD-RestAPI/w
 
 | Name              | Type      | Enum Values             | Default Value  | Description
 | ----------------- | --------- | ----------------------- | -------------- | ----------   |
-| domain            | string    |                         | _null_         | The domain or domain controller tthe server should use.
+| domain            | string    |                         | _null_         | The domain or domain controller the server should use.
 
 ---
 
 # Move
 
+Moves an Active Directory object to new container/OU.
+
+* Request Type - POST
+
+## Request Body
+
+```json
+{
+  "dn": "<DN of the object to move>",
+  "dest": "<DN of the container or OU to move the object into>"
+}
+```
+
+## Move Query Parameters
+
+| Name              | Type      | Enum Values             | Default Value  | Description
+| ----------------- | --------- | ----------------------- | -------------- | ----------   |
+| domain            | string    |                         | _null_         | The domain or domain controller the server should use.
+
 ---
 
 # Rename
+
+Renames an Active Directory object.  This is functionally the same as a simple CommonName (CN) change or a move operation with a new CN set.
+
+* Request Type - PUT
+
+## Request Body
+
+```json
+{
+  "dn": "<DN of the object to rename>",
+  "newName": "<The new CN of the object>"
+}
+```
+
+## Rename Query Parameters
+
+| Name              | Type      | Enum Values             | Default Value  | Description
+| ----------------- | --------- | ----------------------- | -------------- | ----------   |
+| domain            | string    |                         | _null_         | The domain or domain controller the server should use.
 
 ---
 
