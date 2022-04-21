@@ -1,29 +1,26 @@
-## Global Parameters
-
-| Name              | Type      | Enum Values             | Default Value  | Description
-| ----------------- | --------- | ----------------------- | -------------- | ----------   |
-| domain            | string    |                         | _null_         | The domain the server should search in.
-| includeDetails    | boolean   |                         | false          | Indicates the response should details about the LDAP query that was made.
-| limit             | integer   |                         | 0              | Set the limit size of the query; 0 indicates 'no limit'.
-| properties        | string[]  |                         | _null_         | A space (or '+') delimited list of additional properties that each found result should return with.
-| scope             | string    | base, oneLevel, subtree | subtree        | The search scope the query is performed with.
-| searchBase        | string    |                         | _null_         | The distinguishedName of the SearchBase the query should start at.
-| sortBy            | string    |                         | name           | The property the results will sorted by.
-| sortDir           | string    | asc, desc               | asc            | The sort direction.
-
 # GET /search
 
 Performs a generic search for any type of object with the optionally provided parameters.
+
+## Parameters
+
+See [global search parameters](https://github.com/Yevrag35/AD-RestAPI/wiki/Search#global-query-parameters)
 
 # POST /search
 
 Performs a scoped generic search with the specified filter query statement provided by the request body.
 
+## Parameters
+
+See [global search parameters](https://github.com/Yevrag35/AD-RestAPI/wiki/Search#global-query-parameters)
+
+## Body Syntax
+
 See [LDAP Filters JSON Body Syntax](https://github.com/Yevrag35/AD-RestAPI/wiki/LDAP-Filters---JSON-Body-syntax)
 
-## Returns
+# Returns
 
-### 200 OK
+## 200 OK
 ```json
 {
   "host": "string",
@@ -45,7 +42,7 @@ See [LDAP Filters JSON Body Syntax](https://github.com/Yevrag35/AD-RestAPI/wiki/
 }
 ```
 
-### 400 BadRequest
+## 400 BadRequest
 
 The provided query parameters or filter statement body is malformed or invalid.
 
