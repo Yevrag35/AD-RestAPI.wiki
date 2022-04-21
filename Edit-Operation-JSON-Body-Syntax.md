@@ -11,7 +11,9 @@ The base JSON body syntax looks like:
 }
 ```
 
-The edits JSON object can have any combination of the edit keywords added.
+---
+
+The edits JSON object can have any combination of the following edit keywords added.
 
 # Add
 
@@ -33,6 +35,8 @@ EXAMPLE
     }
 }
 ```
+
+---
 
 # Clear
 
@@ -64,3 +68,15 @@ EXAMPLE 2
   }
 }
 ```
+
+---
+
+# Remove
+
+
+
+# Replace
+
+
+
+# Set
