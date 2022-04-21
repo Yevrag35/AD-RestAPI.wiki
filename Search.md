@@ -1,8 +1,8 @@
 The search endpoint is broken into 4 distinct controllers:
 
-# Computer
+# [Computer](https://github.com/Yevrag35/AD-RestAPI/wiki/Computer-Query)
 # [Generic](https://github.com/Yevrag35/AD-RestAPI/wiki/Generic-Search)
-# Group
+# [Group](https://github.com/Yevrag35/AD-RestAPI/wiki/Group-Query)
 # [User](https://github.com/Yevrag35/AD-RestAPI/wiki/User-Query)
 
 # Global Query Parameters
