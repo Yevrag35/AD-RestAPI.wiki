@@ -4,7 +4,7 @@ Performs a generic search for any type of object with the optionally provided pa
 
 ## Parameters
 
-See [global search parameters](https://github.com/Yevrag35/AD-RestAPI/wiki/Search#global-query-parameters)
+See [global search parameters](https://github.com/Yevrag35/AD-RestAPI/wiki/Endpoints#search-query-parameters)
 
 # POST /search
 
