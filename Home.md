@@ -6,11 +6,12 @@ Welcome to the AD-RestAPI wiki!
 
 View pages about each of the different endpoints and requests.
 
-* Create
-* Delete
-* Move
-* Rename
-* [Search/Query](https://github.com/Yevrag35/AD-RestAPI/wiki/Search)
+* [Create](https://github.com/Yevrag35/AD-RestAPI/wiki/Endpoints#create)
+* [Delete](https://github.com/Yevrag35/AD-RestAPI/wiki/Endpoints#delete)
+* [Edit](https://github.com/Yevrag35/AD-RestAPI/wiki/Endpoints#edit)
+* [Move](https://github.com/Yevrag35/AD-RestAPI/wiki/Endpoints#move)
+* [Rename](https://github.com/Yevrag35/AD-RestAPI/wiki/Endpoints#rename)
+* [Search/Query](https://github.com/Yevrag35/AD-RestAPI/wiki/Endpoints#search)
 
 | Endpoint       | Rest Method(s)   | For AD ObjectClass
 | ---------------- | ---------------- | ----------------- |
