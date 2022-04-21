@@ -2,7 +2,15 @@ Welcome to the AD-RestAPI wiki!
 
 [Authentication](https://github.com/Yevrag35/AD-RestAPI/wiki/Authentication) - View pages about Authentication works and how it can be customized.
 
+---
+
 View pages about each of the different endpoints and requests.
+
+* Create
+* Delete
+* Move
+* Rename
+* [Search/Query](https://github.com/Yevrag35/AD-RestAPI/wiki/Search)
 
 | Endpoint       | Rest Method(s)   | For AD ObjectClass
 | ---------------- | ---------------- | ----------------- |
