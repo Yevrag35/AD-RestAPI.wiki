@@ -67,6 +67,6 @@ All of the search endpoints allow for these query parameters in the request:
 
 ---
 
-### Asterisk
+# Asterisk
 
-* = Required Parameter
+\* = Required Parameter
