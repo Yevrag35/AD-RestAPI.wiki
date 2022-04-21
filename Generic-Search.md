@@ -45,6 +45,23 @@ See [LDAP Filters JSON Body Syntax](https://github.com/Yevrag35/AD-RestAPI/wiki/
 }
 ```
 
+### 400 BadRequest
+
+The provided query parameters or filter statement body is malformed or invalid.
+
+```json
+{
+  "type": "string",
+  "title": "string",
+  "status": 0,
+  "detail": "string",
+  "instance": "string",
+  "additionalProp1": "string",
+  "additionalProp2": "string",
+  "additionalProp3": "string"
+}
+```
+
 
 
 
