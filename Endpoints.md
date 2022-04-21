@@ -20,6 +20,8 @@ All of the create endpoints allow for these query parameters in the request:
 
 Deletes an object from Active Directory.
 
+* Request Type - DELETE
+
 ## Query Parameters
 
 | Name              | Type      | Enum Values             | Default Value  | Description
@@ -30,6 +32,20 @@ Deletes an object from Active Directory.
 ---
 
 # Edit
+
+Edits an existing object in Active Directory.
+
+* Request Type - PUT
+
+## Request Body
+
+See [Edit Operation - JSON Body Syntax](https://github.com/Yevrag35/AD-RestAPI/wiki/Edit-Operation-JSON-Body-Syntax)
+
+## Edit Query Parameters
+
+| Name              | Type      | Enum Values             | Default Value  | Description
+| ----------------- | --------- | ----------------------- | -------------- | ----------   |
+| domain            | string    |                         | _null_         | The domain or domain controller tthe server should use.
 
 ---
 
