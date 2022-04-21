@@ -12,7 +12,7 @@ Performs a scoped generic search with the specified filter query statement provi
 
 ## Parameters
 
-See [global search parameters](https://github.com/Yevrag35/AD-RestAPI/wiki/Search#global-query-parameters)
+See [global search parameters](https://github.com/Yevrag35/AD-RestAPI/wiki/Endpoints#search-query-parameters)
 
 ## Body Syntax
 
