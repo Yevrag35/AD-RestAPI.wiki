@@ -6,8 +6,6 @@ The create endpoints are broken into 3 distinct controllers:
 ## [OrganizationalUnit](https://github.com/Yevrag35/AD-RestAPI/wiki/OU-Create)
 ## [User](https://github.com/Yevrag35/AD-RestAPI/wiki/User-Create)
 
----
-
 ## Create Query Parameters
 
 All of the create endpoints allow for these query parameters in the request:
@@ -26,7 +24,7 @@ Deletes an object from Active Directory.
 
 | Name              | Type      | Enum Values             | Default Value  | Description
 | ----------------- | --------- | ----------------------- | -------------- | ----------   |
-| dn[*](https://github.com/Yevrag35/AD-RestAPI/wiki/Endpoints#asterisk)                | string    |                         | N/A         | The domain or domain controller the server should use in the search.
+| dn[*](https://github.com/Yevrag35/AD-RestAPI/wiki/Endpoints#asterisk)                | string    |                         | N/A         | The distinguishedName of the object to delete.
 | domain            | string    |                         | _null_         | The domain or domain controller the server should use in the search.
 
 ---
@@ -51,8 +49,6 @@ The search endpoint is broken into 4 distinct controllers:
 ## [Generic](https://github.com/Yevrag35/AD-RestAPI/wiki/Generic-Search)
 ## [Group](https://github.com/Yevrag35/AD-RestAPI/wiki/Group-Query)
 ## [User](https://github.com/Yevrag35/AD-RestAPI/wiki/User-Query)
-
----
 
 ## Search Query Parameters
 
