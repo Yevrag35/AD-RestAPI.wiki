@@ -1,4 +1,4 @@
-LDAP filters are specified in the request body sent to a "/search/\<type\>" API endpoint.
+LDAP filters are specified in the request body sent to a [/search/*](https://github.com/Yevrag35/AD-RestAPI/wiki/Endpoints#search) API endpoint.
 
 The [keywords](https://github.com/Yevrag35/AD-RestAPI/blob/master/AD.Api.Ldap/Filters/FilterType.cs) for the different operations are:
 
