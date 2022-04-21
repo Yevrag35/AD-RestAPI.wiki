@@ -164,3 +164,14 @@ EXAMPLE 2
   }
 }
 ```
+
+---
+
+# Order of Operations
+
+When specifying multiple operation keywords together in a single request, each operation will be executed in the following order:
+
+* Remove
+* Add
+* Replace
+* Clear
