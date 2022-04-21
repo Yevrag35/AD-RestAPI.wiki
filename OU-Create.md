@@ -50,12 +50,12 @@ The provided query parameters or request body is malformed or invalid.
 
 ```json
 {
-  "success": true,
+  "success": false,
   "message": "An exception occurred.",
   "error": {
     "errorCode": -2147483648,
     "errorExtended": "<additional details if available>",
-    "onProperty": "mail",
+    "onProperty": "description",
     "operationType": "Set"
   }
 }
