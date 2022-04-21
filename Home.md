@@ -12,6 +12,6 @@ Welcome to the AD-RestAPI wiki!
 | /move            | PUT              | \*ANY\*
 | /rename          | PUT              | \*ANY\*
 | [/search](https://github.com/Yevrag35/AD-RestAPI/wiki/Generic-Search)          | GET, POST        | \*ANY\*
-| /search/computer | GET, POST        | computer
-| /search/group    | GET, POST        | group
-| /search/user     | GET, POST        | user
+| [/search/computer](https://github.com/Yevrag35/AD-RestAPI/wiki/Computer-Query) | GET, POST        | computer
+| [/search/group](https://github.com/Yevrag35/AD-RestAPI/wiki/Group-Query)    | GET, POST        | group
+| [/search/user](https://github.com/Yevrag35/AD-RestAPI/wiki/User-Query)     | GET, POST        | user
