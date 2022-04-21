@@ -112,7 +112,7 @@ All of the search endpoints allow for these query parameters in the request:
 | ----------------- | --------- | ----------------------- | -------------- | ----------   |
 | domain            | string    |                         | _null_         | The domain or domain controller the server should use in the search.
 | includeDetails    | boolean   |                         | false          | Indicates the response should details about the LDAP query that was made.
-| limit             | integer   |                         | 0              | Set the limit size of the query; 0 indicates 'no limit'.
+| limit             | integer   |                         | 0              | Set the limit size of the query; 0 indicates 'use server limit'.
 | properties        | string[]  |                         | _null_         | A space (or '+') delimited list of additional properties that each found result should return with.
 | scope             | string    | base, oneLevel, subtree | subtree        | The search scope the query is performed with.
 | searchBase        | string    |                         | _null_         | The distinguishedName of the SearchBase the query should start at.
