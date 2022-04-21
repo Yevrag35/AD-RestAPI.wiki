@@ -5,6 +5,8 @@ The search endpoint is broken into 4 distinct controllers:
 # [Group](https://github.com/Yevrag35/AD-RestAPI/wiki/Group-Query)
 # [User](https://github.com/Yevrag35/AD-RestAPI/wiki/User-Query)
 
+---
+
 # Global Query Parameters
 
 All of the search endpoints allow for these query parameters in the request:
