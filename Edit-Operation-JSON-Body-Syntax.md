@@ -171,7 +171,8 @@ EXAMPLE 2
 
 When specifying multiple operation keywords together in a single request, each operation will be executed in the following order:
 
-* Remove
-* Add
-* Replace
-* Clear
+1. Set
+1. Remove
+1. Add
+1. Replace
+1. Clear
