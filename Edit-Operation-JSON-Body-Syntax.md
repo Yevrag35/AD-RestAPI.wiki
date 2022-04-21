@@ -73,10 +73,61 @@ EXAMPLE 2
 
 # Remove
 
+Indicates to remove only the specified values from the designated properties of an Active Directory object.
 
+Remove accepts a JSON object of property JSON objects where each property of said object matches an existing value that is to be removed.
+
+EXAMPLE 1
+
+```json
+{
+  "dn": "CN=John Doe,DC=contoso,DC=com",
+  "edits": {
+    "remove": {
+      "proxyAddresses": "smtp:badaddress@smtp.com"
+    }
+  }
+}
+```
+
+EXAMPLE 2
+
+```json
+{
+  "dn": "CN=John Doe,DC=contoso,DC=com",
+  "edits": {
+    "remove": {
+      "proxyAddresses": [
+        "smtp:badaddress@smtp.com",
+        "smtp:anotherbadaddress@smtp.com"
+      ]
+    }
+  }
+}
+```
+
+---
 
 # Replace
 
+Indicates that the specified properties should have their existing values replaced with new ones.
 
+Replace accepts a JSON object of property JSON objects where each property of said object matches an existing value with the JSON value being the replacement.
+
+EXAMPLE
+
+```json
+{
+  "dn": "CN=John Doe,DC=contoso,DC=com",
+  "edits": {
+    "replace": {
+      "proxyAddresses": {
+        "smtp:badaddress@smtp.com": "smtp:goodaddress@smtp.com"
+      }
+  }
+}
+```
+
+---
 
 # Set
