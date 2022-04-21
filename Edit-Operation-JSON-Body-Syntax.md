@@ -15,7 +15,9 @@ The edits JSON object can have any combination of the edit keywords added.
 
 # Add
 
-This indicates to add the specified value(s) to designated attributes.  No existing values are overwritten using this.
+Indicates to add the specified value(s) to designated attributes.  No existing values are overwritten using this.
+
+Add accepts a JSON object of property/value pairs.
 
 EXAMPLE
 
@@ -29,5 +31,36 @@ EXAMPLE
         "smtp:anotheremail@wherever.com"
       ]
     }
+}
+```
+
+# Clear
+
+Indicates to remove ALL values from a property value collection (e.g. - ProxyAddresses).
+
+Clear can accept a single string value or be a JSON arrays of property names.
+
+EXAMPLE 1
+
+```json
+{
+  "dn": "CN=John Doe,DC=contoso,DC=com",
+  "edits": {
+    "clear": "proxyAddresses"
+  }
+}
+```
+
+EXAMPLE 2
+
+```json
+{
+  "dn": "CN=John Doe,DC=contoso,DC=com",
+  "edits": {
+    "clear": [
+      "description",
+      "proxyAddresses"
+    ]
+  }
 }
 ```
