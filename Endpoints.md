@@ -8,7 +8,7 @@ The create endpoints are broken into 3 distinct controllers:
 
 ---
 
-## Global Query Parameters
+## Create Query Parameters
 
 All of the create endpoints allow for these query parameters in the request:
 
@@ -19,6 +19,15 @@ All of the create endpoints allow for these query parameters in the request:
 ---
 
 # Delete
+
+Deletes an object from Active Directory.
+
+## Query Parameters
+
+| Name              | Type      | Enum Values             | Default Value  | Description
+| ----------------- | --------- | ----------------------- | -------------- | ----------   |
+| dn[*](https://github.com/Yevrag35/AD-RestAPI/wiki/Endpoints#asterisk)                | string    |                         | N/A         | The domain or domain controller the server should use in the search.
+| domain            | string    |                         | _null_         | The domain or domain controller the server should use in the search.
 
 ---
 
@@ -45,7 +54,7 @@ The search endpoint is broken into 4 distinct controllers:
 
 ---
 
-## Global Query Parameters
+## Search Query Parameters
 
 All of the search endpoints allow for these query parameters in the request:
 
@@ -59,3 +68,9 @@ All of the search endpoints allow for these query parameters in the request:
 | searchBase        | string    |                         | _null_         | The distinguishedName of the SearchBase the query should start at.
 | sortBy            | string    |                         | name           | The property the results will sorted by.
 | sortDir           | string    | asc, desc               | asc            | The sort direction.
+
+---
+
+### Asterisk
+
+* = Required Parameter
