@@ -20,7 +20,7 @@ View pages about each of the different endpoints and requests.
 | [/create/user](https://github.com/Yevrag35/AD-RestAPI/wiki/User-Create)     | POST             | user
 | [/delete](https://github.com/Yevrag35/AD-RestAPI/wiki/Endpoints#delete)          | DELETE           | \*ANY\*
 | [/edit](https://github.com/Yevrag35/AD-RestAPI/wiki/Endpoints#edit)            | PUT              | \*ANY\*
-| [/move](https://github.com/Yevrag35/AD-RestAPI/wiki/Endpoints#move)            | PUT              | \*ANY\*
+| [/move](https://github.com/Yevrag35/AD-RestAPI/wiki/Endpoints#move)            | POST              | \*ANY\*
 | [/rename](https://github.com/Yevrag35/AD-RestAPI/wiki/Endpoints#rename)          | PUT              | \*ANY\*
 | [/search](https://github.com/Yevrag35/AD-RestAPI/wiki/Generic-Search)          | GET, POST        | \*ANY\*
 | [/search/computer](https://github.com/Yevrag35/AD-RestAPI/wiki/Computer-Query) | GET, POST        | computer
