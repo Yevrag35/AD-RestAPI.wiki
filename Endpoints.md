@@ -26,7 +26,7 @@ Deletes an object from Active Directory.
 
 | Name              | Type      | Enum Values             | Default Value  | Description
 | ----------------- | --------- | ----------------------- | -------------- | ----------   |
-| dn[*](https://github.com/Yevrag35/AD-RestAPI/wiki/Endpoints#asterisk)                | string    |                         | N/A         | The distinguishedName of the object to delete.
+| dn[*](#asterisk)                | string    |                         | N/A         | The distinguishedName of the object to delete.
 | domain            | string    |                         | _null_         | The domain or domain controller the server should use.
 
 ---
