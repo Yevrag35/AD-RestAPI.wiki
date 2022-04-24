@@ -4,7 +4,7 @@ Performs a "Reset Password" operation on the specified account.  Different from 
 
 ## Query Parameters
 
-See [password query parameters](https://github.com/Yevrag35/AD-RestAPI/wiki/Endpoints/#password-query-parameters)
+See [password query parameters](https://github.com/Yevrag35/AD-RestAPI/wiki/Endpoints#password-query-parameters)
 
 ## Body Syntax
 
