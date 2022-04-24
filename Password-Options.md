@@ -8,8 +8,8 @@ You're no doubt aware that websites (such as GitHub) use certificate encryption 
 
 Using a something similar, I've programmed the ability to:
 
-#1. Encrypt passwords with "certificates"
-#1. Send the encrypted base64 to the API
-#1. Have the API be able to decrypt the string.
+1. Encrypt passwords with "certificates"
+1. Send the encrypted base64 to the API
+1. Have the API be able to decrypt the string.
 
 That way, not only is the tunnel between the requester and the API secure, but the sensitive portions of the body are as well.
