@@ -72,6 +72,21 @@ Moves an Active Directory object to new container/OU.
 
 ---
 
+# Password
+
+The password endpoints are broken into 2 distinct operations:
+
+## [Change](https://github.com/Yevrag35/AD-RestAPI/wiki/Password-Change)
+## [Reset](https://github.com/Yevrag35/AD-RestAPI/wiki/Password-Reset)
+
+## Password Query Parameters
+
+| Name              | Type      | Enum Values             | Default Value  | Description
+| ----------------- | --------- | ----------------------- | -------------- | ----------   |
+| domain            | string    |                         | _null_         | The domain or domain controller the server should use.
+
+---
+
 # Rename
 
 Renames an Active Directory object.  This is functionally the same as a simple CommonName (CN) change or a move operation with a new CN set.
